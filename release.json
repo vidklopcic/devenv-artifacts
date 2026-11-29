@@ -1,0 +1,13 @@
+{
+ "version": 18,
+ "files": {
+  "devenv-device-darwin-amd64": "e631195a51b42a865a62dcf8a54591db8aab821c59776623faf35a452b89c335",
+  "devenv-device-darwin-arm64": "70739a4f6f4fa55e76ae54c2391e6d6c15b917bde7dcd1a752a9f7d37400ecec",
+  "devenv-device-linux-amd64": "3709d73b0a80dc246d6f3735e7c9b4fd23bbb5caaed5b32379e76acb2e4a7e22",
+  "devenv-device-linux-arm64": "400d3e974e706aa3a7fe4d1fd2a1bc31e6e154caa994555e88f52fab0b639c99",
+  "devenv-device-linux-armv6": "ae95955d3cf5b9b07b286a073abd5d7142dca68fef07237c9b212187c0a4c17e",
+  "devenv-device-linux-armv7": "5744f09d7ab68b20a17ca093d2abb448fd6b626f09679682e8b53012aa28943a",
+  "devenv-device-windows-amd64.exe": "58c3a3e7fe0a68141d6b14cb951724cbd9c377a584e6ef90fccc6c25b5787b70",
+  "devenv-device-windows-arm64.exe": "e3b41e241eaf7ee6ff915b5e377bd44e6da5286e788cc066ea250c368e13cd98"
+ }
+}
